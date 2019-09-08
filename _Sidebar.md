@@ -6,7 +6,7 @@
 * [[Commands|]]
 * [[Permissions|]]
 
-## Editing
+### Editing
 * [[Menu Editor|]]
 * [[Particle Editor|]]
 * [[Actions|]]
