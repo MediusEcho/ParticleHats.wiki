@@ -147,7 +147,7 @@
 > ###### [Content ▲](#content)
 
 ## Display Mode
-> The [[Display Mode|]] Lets you define how items are displayed in menus. If you have more than one item to display, the `icon-update-frequency` will determine how frequently items will be swapped  
+> The display mode Lets you define how items are displayed in menus. If you have more than one item to display, the `icon-update-frequency` will determine how frequently items will be swapped  
 > ```
 > display-mode: display_in_order
 > icon-update-frequency: 2
