@@ -18,7 +18,7 @@
 * [[particles.yml|]]
 
 ### Languages
-* [[en_US.land|]]
+* [[en_US.lang|]]
 
 ### API
 * [[API|]]
