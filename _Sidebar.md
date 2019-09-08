@@ -6,6 +6,13 @@
 * [[Commands|]]
 * [[Permissions|]]
 
+### Particles
+* [[Particles|]]
+* [[Types|]]
+* [[Custom Types|]]
+* [[Modes|]]
+* [[Properties|]]
+
 ### Editing
 * [[Menu Editor|]]
 * [[Particle Editor|]]
