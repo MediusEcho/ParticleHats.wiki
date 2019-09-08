@@ -296,9 +296,14 @@
 > ###### [Content ▲](#content)
 
 ## Tracking Method
-> Some types, such as the [[Cape|https://github.com/MediusEcho/ParticleHats/wiki/Types#cape]], are designed to display relative to the players direction. others support multiple [[Tracking Methods|]]
+> Some types, such as the [[Cape|https://github.com/MediusEcho/ParticleHats/wiki/Types#cape]], are designed to display relative to the players direction. others support multiple tracking Methods
 >
 > `tracking: track_nothing`
+>
+> Supported values are
+> * track_nothing
+> * track_head_movement
+> * track_body_rotation
 >
 > ###### [Content ▲](#content)
 
