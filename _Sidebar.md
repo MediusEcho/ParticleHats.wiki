@@ -1,8 +1,8 @@
 ### Getting Started
 * [[Installation|]]
-  - [[First Time Setup|]]
-  - [[Requirements|]]
-  - [[Compatibility|]]
+  - [[First Time Setup|https://github.com/MediusEcho/ParticleHats/wiki/Installation#first-time-installing]]
+  - [[Requirements|https://github.com/MediusEcho/ParticleHats/wiki/Installation#requirements]]
+  - [[Compatibility|https://github.com/MediusEcho/ParticleHats/wiki/Installation#compatibility]]
 * [[Commands|]]
 * [[Permissions|]]
 
