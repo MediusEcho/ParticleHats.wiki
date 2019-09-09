@@ -11,12 +11,11 @@
 * [[Types|]]
 * [[Custom Types|]]
 * [[Modes|]]
+* [[Actions|]]
 * [[Properties|]]
 
 ### Editing
 * [[Menu Editor|]]
-* [[Particle Editor|]]
-* [[Actions|]]
 * [[Purchase Menu|]]
 
 ### Configuration
