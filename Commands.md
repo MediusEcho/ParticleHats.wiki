@@ -112,6 +112,37 @@
 >
 > Lets you import your local .yml files into your MySQL database
 
+## NPC Manage
+> `/h npc manage`  
+> permission: `particlehats.command.npc.manage`  
+>
+> Opens a gui menu where you can manage a CitizenNPC's equipped particles
+
+## NPC Set
+> `/h npc set [id] [label]` 
+> permission: `particlehats.command.npc.set`
+>
+> Equips this NPC with particle belonging to the label
+
+## NPC Clear
+> `/h npc clear [id]`  
+> permission: `particlehats.command.npc.clear`
+>
+> Clears all equipped particles for the NPC
+
+## Toggle
+> `/h toggle [on/off]`  
+> permission: `particlehats.command.toggle`
+>
+> Toggles all equipped particles on/off  
+> Also accepts [on,off,yes,no,1,0,true,false]
+
+## Toggle Player
+> `/h toggle [on/off] [player]`  
+> permission: `particlehats.command.toggle.player`
+>
+> Toggles a players equipped particles on/off
+
 ## Command Target Selectors
 > permission: `particlehats.command.selectors`  
 > wildcard: `particlehats.command.*`
