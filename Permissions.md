@@ -20,3 +20,6 @@
 > wildcard: `particlehats.command.*`
 >
 > [[List of available commands|https://github.com/MediusEcho/ParticleHats/wiki/Commands]]
+
+## Groups
+> `particlehats.group.[group]`
