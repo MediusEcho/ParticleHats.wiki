@@ -28,6 +28,7 @@ __Versions__
 - 1.12.x
 - 1.13.x
 - 1.14.x  
+- 1.15.x  
   
 __Not Working__
 * 1.7.10: While there are no errors when using this plugin on 1.7.10. Particles do not render.
