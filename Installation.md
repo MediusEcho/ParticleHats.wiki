@@ -35,4 +35,4 @@ __Not Working__
 
 __MySQL__
 * `1.8` through `1.11` is compatible with MySQL community server 5.7.6, version 8.0 does not work
-* `1.12` through `1.14+` is compatible with MySQL community server 5.7.6+
+* `1.12` through `1.15+` is compatible with MySQL community server 5.7.6+
